@@ -28,40 +28,36 @@ import siteConfig from "@/config/site";
 import PageBreadcrumbs from "@/components/PageBreadcrumbs";
 
 export const metadata: Metadata = {
-  title: { absolute: "Shankarpally Real Estate | Arjun Realty" },
+  title: { absolute: "Shankarpally 45 Acres vs 108 Acres | Arjun Realty" },
   description:
-    "Two Shankarpally projects — 45 acres, 100% HMDA & RERA approved with a 25,000 SFT clubhouse; 108 acres pre-launch at ₹25,000/sq. yd. Register for details.",
+    "Compare Shankarpally 45 Acres HMDA approved projects versus 108 Acres pre-launch. Price analysis, market insights, investment evaluation framework. From ₹25,000/sq.yd.",
   keywords: [
-    "HMDA approved plots Shankarpally",
-    "RERA registered plots Hyderabad",
-    "Shankarpally plots",
-    "plots in Shankarpally",
-    "open plots near Hyderabad",
-    "Shankarpally real estate",
-    "western Hyderabad real estate",
-    "Arjun Realty Shankarpally",
-    "invest in Shankarpally",
-    "Hyderabad growth corridor",
-    "villa plots near Kokapet",
-    "Golden Triangle Hyderabad plots",
-    "Shankarpally connectivity",
-    "Shankarpally villa market",
+    "Shankarpally 45 acres vs 108 acres",
+    "Shankarpally plot comparison",
+    "Hyderabad pre-launch plots",
+    "Shankarpally investment comparison",
+    "HMDA vs pre-launch projects Hyderabad",
+    "45 acre vs 108 acre plots",
+    "Shankarpally 45 acres HMDA",
+    "Shankarpally 108 acres pre-launch",
+    "₹25000 per sq yd plots",
+    "Shankarpally market comparison",
   ],
   alternates: {
     canonical: siteConfig.url + "/arjun-realty",
   },
   openGraph: {
-    title: "Shankarpally Real Estate Opportunities",
+    title: "Shankarpally 45 Acres vs 108 Acres | Arjun Realty",
     description:
-      "Two Shankarpally projects — 45 acres, 100% HMDA & RERA approved with a 25,000 SFT clubhouse; 108 acres pre-launch at ₹25,000/sq. yd. Register for details.",
+      "Compare Shankarpally 45 Acres HMDA approved projects versus 108 Acres pre-launch. Price analysis, market insights, investment evaluation framework.",
     url: siteConfig.url + "/arjun-realty",
     images: [{ url: "https://www.arjunrealty.co.in/og-image.png", width: 1200, height: 630, alt: "Shankarpally Opportunities — Arjun Realty" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shankarpally Real Estate Opportunities",
+    title: "Shankarpally 45 Acres vs 108 Acres | Arjun Realty",
     description:
-      "Two Shankarpally projects — 45 acres, 100% HMDA & RERA approved with a 25,000 SFT clubhouse; 108 acres pre-launch at ₹25,000/sq. yd. Register for details.",
+      "Compare Shankarpally 45 Acres HMDA approved projects versus 108 Acres pre-launch. Price analysis, market insights, investment evaluation framework.",
     images: ["https://www.arjunrealty.co.in/og-image.png"],
   },
 };
