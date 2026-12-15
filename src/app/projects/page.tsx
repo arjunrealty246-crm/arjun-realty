@@ -153,7 +153,18 @@ export default function ProjectsPage() {
                           </div>
                           <div className="absolute bottom-4 left-4 z-10">
                             <div className="px-4 py-2 rounded-xl glass-strong backdrop-blur-md">
-                              <span className="block text-lg font-bold text-gradient">{p.startingPrice}</span>
+                              {p.slug === "jb-harmony-woods" ? (
+  <span className="inline-flex flex-col">
+    <span className="text-xs text-white/60 line-through decoration-red-500 decoration-2">
+      ₹27,500
+    </span>
+    <span className="block text-base sm:text-lg font-bold text-gradient">
+      Offer Price: ₹24,999 / Sq. Yd.
+    </span>
+  </span>
+) : (
+  <span className="block text-lg font-bold text-gradient">{p.startingPrice}</span>
+)}
                               <span className="text-[9px] text-white/35 uppercase tracking-wider">Starting From</span>
                             </div>
                           </div>

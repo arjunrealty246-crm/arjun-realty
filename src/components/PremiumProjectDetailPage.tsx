@@ -432,7 +432,17 @@ export default function PremiumProjectDetailPage({
                   {
                     icon: <Banknote className="h-6 w-6 text-primary" />,
                     label: t.startingPrice,
-                    value: project.startingPrice,
+                    value: project.slug === "jb-harmony-woods" ? (
+  <span className="inline-flex flex-col items-center">
+    <span className="text-xs text-white/50 line-through decoration-red-500 decoration-2">
+      ₹27,500
+    </span>
+    <span className="text-primary">Offer Price: ₹24,999 / Sq. Yd.</span>
+  </span>
+) : (
+  project.startingPrice
+),
+              
                   },
                   {
                     icon: <Ruler className="h-6 w-6 text-primary" />,
