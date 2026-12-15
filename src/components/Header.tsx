@@ -26,6 +26,7 @@ const navKeyByHref: Record<string, keyof Dictionary["nav"]> = {
   "/why-hyderabad": "whyHyderabad",
   "/nri-investment": "nri",
   "/insights": "insights",
+  "/blog": "blog",
   "/testimonials": "testimonials",
   "/schedule-site-visit": "scheduleVisit",
   "/contact": "contact",

@@ -14,6 +14,7 @@ const hi: Dictionary = {
     whyHyderabad: "हैदराबाद क्यों",
     nri: "NRI निवेश",
     insights: "जानकारी",
+    blog: "ब्लॉग",
     testimonials: "प्रतिक्रियाएँ",
     scheduleVisit: "साइट विज़िट शेड्यूल करें",
     contact: "संपर्क करें",

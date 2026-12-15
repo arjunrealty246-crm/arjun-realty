@@ -46,6 +46,70 @@ body {
   font-feature-settings: "kern" 1, "liga" 1;
 }
 
+.blog-content {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 1.0625rem;
+  line-height: 1.85;
+}
+
+.blog-content > * + * {
+  margin-top: 1.5rem;
+}
+
+.blog-content h2 {
+  margin-top: 3rem;
+  color: #fff;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.blog-content h3 {
+  margin-top: 2.25rem;
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.blog-content a {
+  color: #fb923c;
+  text-decoration: underline;
+  text-decoration-color: rgba(251, 146, 60, 0.35);
+  text-underline-offset: 4px;
+}
+
+.blog-content ul,
+.blog-content ol {
+  padding-left: 1.35rem;
+}
+
+.blog-content ul {
+  list-style: disc;
+}
+
+.blog-content ol {
+  list-style: decimal;
+}
+
+.blog-content li + li {
+  margin-top: 0.65rem;
+}
+
+.blog-content blockquote {
+  border-left: 2px solid #f97316;
+  background: rgba(249, 115, 22, 0.06);
+  padding: 1.25rem 1.5rem;
+  color: rgba(255, 255, 255, 0.78);
+  font-style: italic;
+}
+
+.blog-content strong {
+  color: rgba(255, 255, 255, 0.88);
+  font-weight: 650;
+}
+
 /* ──────────────────── ACCESSIBILITY ──────────────────── */
 
 *:focus-visible {

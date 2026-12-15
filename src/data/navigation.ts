@@ -32,6 +32,7 @@ export const footerQuickLinks: { label: string; href: string }[] = [
   { label: "Why Hyderabad", href: "/why-hyderabad" },
   { label: "NRI Investment", href: "/nri-investment" },
   { label: "Insights", href: "/insights" },
+  { label: "Blog", href: "/blog" },
   { label: "Testimonials", href: "/testimonials" },
   { label: "Schedule Site Visit", href: "/schedule-site-visit" },
   { label: "Contact", href: "/contact" },

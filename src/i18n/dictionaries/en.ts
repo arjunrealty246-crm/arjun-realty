@@ -12,6 +12,7 @@ const en = {
     whyHyderabad: "Why Hyderabad",
     nri: "NRI Investment",
     insights: "Insights",
+    blog: "Blog",
     testimonials: "Testimonials",
     scheduleVisit: "Schedule Site Visit",
     contact: "Contact",

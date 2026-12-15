@@ -14,6 +14,7 @@ const te: Dictionary = {
     whyHyderabad: "హైదరాబాద్ ఎందుకు",
     nri: "NRI పెట్టుబడులు",
     insights: "అంతర్దృష్టులు",
+    blog: "బ్లాగ్",
     testimonials: "అభిప్రాయాలు",
     scheduleVisit: "సైట్ విజిట్ షెడ్యూల్ చేయండి",
     contact: "సంప్రదించండి",

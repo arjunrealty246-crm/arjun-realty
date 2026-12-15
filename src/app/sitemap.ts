@@ -4,6 +4,7 @@ import { projects } from "@/data/projects";
 import { insights, insightCategories, getInsightsByCategory } from "@/data/insights";
 import { localePath, hasLocalizedRoute } from "@/i18n/config";
 import { getTranslatedLocales } from "@/i18n/content/status";
+import { getAllBlogPosts } from "@/lib/blog";
 
 type BaseEntry = MetadataRoute.Sitemap[number];
 
@@ -49,8 +50,9 @@ function withLocales(entry: BaseEntry): MetadataRoute.Sitemap {
   return [self, ...localized];
 }
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = siteConfig.url;
+  const blogPosts = await getAllBlogPosts();
 
   const staticRoutes: BaseEntry[] = [
     { url: baseUrl, lastModified: "2026-08-20", changeFrequency: "weekly" as const, priority: 1.0 },
@@ -59,6 +61,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/about`, lastModified: "2026-08-20", changeFrequency: "monthly" as const, priority: 0.8 },
     { url: `${baseUrl}/projects`, lastModified: "2026-08-20", changeFrequency: "weekly" as const, priority: 0.9 },
     { url: `${baseUrl}/insights`, lastModified: "2026-08-28", changeFrequency: "weekly" as const, priority: 0.7 },
+    { url: `${baseUrl}/blog`, lastModified: blogPosts[0]?.date ?? "2026-12-15", changeFrequency: "weekly" as const, priority: 0.7 },
     { url: `${baseUrl}/builders`, lastModified: "2026-08-20", changeFrequency: "monthly" as const, priority: 0.7 },
     { url: `${baseUrl}/why-hyderabad`, lastModified: "2026-08-20", changeFrequency: "monthly" as const, priority: 0.7 },
     { url: `${baseUrl}/vikarabad`, lastModified: "2026-09-01", changeFrequency: "weekly" as const, priority: 0.8 },
@@ -109,10 +112,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
+  const blogRoutes: BaseEntry[] = blogPosts.map((post) => ({
+    url: `${baseUrl}/blog/${post.slug}`,
+    lastModified: post.date,
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
+
   return [
     ...staticRoutes,
     ...insightCategoryRoutes,
     ...projectRoutes,
     ...insightRoutes,
+    ...blogRoutes,
   ].flatMap(withLocales);
 }
