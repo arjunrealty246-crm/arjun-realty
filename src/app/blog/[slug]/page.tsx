@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, CalendarDays } from "lucide-react";
 import PageBreadcrumbs from "@/components/PageBreadcrumbs";
+import BlogImage from "@/components/BlogImage";
 import siteConfig from "@/config/site";
 import { getAllBlogPosts, getBlogPost } from "@/lib/blog";
 
@@ -92,6 +93,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               <time dateTime={post.date}>{formatDate(post.date)}</time>
             </div>
           </header>
+
+          {post.image && (
+            <BlogImage
+              src={post.image}
+              alt={post.title}
+              className="my-8 aspect-video w-full rounded-2xl border border-white/10 object-cover shadow-xl"
+            />
+          )}
 
           <div
             className="blog-content"
