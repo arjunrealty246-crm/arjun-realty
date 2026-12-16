@@ -3,7 +3,7 @@ title: "HMDA Approval Explained: A Buyer’s Guide to Hyderabad Plots 2026"
 description: "Planning to buy land in Hyderabad? Learn what HMDA approval covers and critical checklist items for 2026. Explore premium HMDA-approved plots with Arjun Realty."
 date: "2026-12-16"
 project: "Hyderabad Open Plots"
-image: "/images/blogs/default-blog.jpg"
+image: "/images/blogs/hmda-approval-guide-hyderabad.png"
 ---
 
 Buying an open plot is one of the most rewarding investments in Hyderabad. However, with rapid urban expansion, navigating legal documentation can be overwhelming. As you look toward the future in 2026, understanding what "HMDA Approved" truly means is your first step toward a secure real estate investment.
