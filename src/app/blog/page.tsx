@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight, CalendarDays, Newspaper } from "lucide-react";
 import PageBreadcrumbs from "@/components/PageBreadcrumbs";
 import SectionLabel from "@/components/SectionLabel";
+import BlogImage from "@/components/BlogImage";
 import siteConfig from "@/config/site";
 import { getAllBlogPosts } from "@/lib/blog";
 
@@ -67,24 +68,33 @@ export default async function BlogPage() {
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {posts.map((post) => (
                 <Link key={post.slug} href={`/blog/${post.slug}`} className="group block h-full">
-                  <article className="glass-card flex h-full flex-col rounded-2xl p-6">
-                    <span className="mb-5 inline-flex w-fit rounded-full border border-primary/20 bg-primary/[0.08] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-primary">
-                      {post.project}
-                    </span>
-                    <div className="mb-3 flex items-center gap-2 text-[11px] text-white/35">
-                      <CalendarDays className="h-3.5 w-3.5 text-primary/60" />
-                      <time dateTime={post.date}>{formatDate(post.date)}</time>
+                  <article className="glass-card flex h-full flex-col overflow-hidden rounded-2xl">
+                    {post.image && (
+                      <BlogImage
+                        src={post.image}
+                        alt={post.title}
+                        className="aspect-video w-full object-cover"
+                      />
+                    )}
+                    <div className="flex flex-1 flex-col p-6">
+                      <span className="mb-5 inline-flex w-fit rounded-full border border-primary/20 bg-primary/[0.08] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-primary">
+                        {post.project}
+                      </span>
+                      <div className="mb-3 flex items-center gap-2 text-[11px] text-white/35">
+                        <CalendarDays className="h-3.5 w-3.5 text-primary/60" />
+                        <time dateTime={post.date}>{formatDate(post.date)}</time>
+                      </div>
+                      <h2 className="text-xl font-bold leading-snug tracking-tight text-white transition-colors duration-300 group-hover:text-primary">
+                        {post.title}
+                      </h2>
+                      <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-white/40">
+                        {post.description}
+                      </p>
+                      <span className="mt-auto pt-6 inline-flex items-center gap-2 text-[13px] font-semibold text-primary">
+                        Read article
+                        <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+                      </span>
                     </div>
-                    <h2 className="text-xl font-bold leading-snug tracking-tight text-white transition-colors duration-300 group-hover:text-primary">
-                      {post.title}
-                    </h2>
-                    <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-white/40">
-                      {post.description}
-                    </p>
-                    <span className="mt-auto pt-6 inline-flex items-center gap-2 text-[13px] font-semibold text-primary">
-                      Read article
-                      <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-                    </span>
                   </article>
                 </Link>
               ))}

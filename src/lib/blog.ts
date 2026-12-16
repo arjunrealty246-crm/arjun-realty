@@ -13,6 +13,7 @@ export interface BlogPostMeta {
   description: string;
   date: string;
   project: string;
+  image?: string;
 }
 
 export interface BlogPost extends BlogPostMeta {
@@ -28,6 +29,11 @@ function getString(data: Record<string, unknown>, key: keyof Omit<BlogPostMeta, 
     throw new Error(`Blog frontmatter "${key}" must be a non-empty string.`);
   }
   return value.trim();
+}
+
+function getOptionalString(data: Record<string, unknown>, key: string): string | undefined {
+  const value = data[key];
+  return typeof value === "string" && value.trim() !== "" ? value.trim() : undefined;
 }
 
 function parsePost(filename: string, source: string): BlogPost {
@@ -54,6 +60,7 @@ function parsePost(filename: string, source: string): BlogPost {
     description: getString(data, "description"),
     date,
     project: getString(data, "project"),
+    image: getOptionalString(data, "image"),
     contentHtml: "",
   };
 }
@@ -74,12 +81,13 @@ export const getAllBlogPosts = cache(async (): Promise<BlogPostMeta[]> => {
   return files
     .map(({ filename, source }) => parsePost(filename, source))
     .sort((a, b) => b.date.localeCompare(a.date))
-    .map(({ slug, title, description, date, project }) => ({
+    .map(({ slug, title, description, date, project, image }) => ({
       slug,
       title,
       description,
       date,
       project,
+      image,
     }));
 });
 
