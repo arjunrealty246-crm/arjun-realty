@@ -3,6 +3,7 @@ title: "RRR Impact on Shankarpally Land Rates & Open Plots"
 description: "Discover how the Regional Ring Road (RRR) is driving land rates in Shankarpally. Invest in HMDA open plots near IIT Hyderabad with Arjun Realty."
 date: "2026-12-15"
 project: "Open Plots in Shankarpally"
+image: "/images/blogs/rrr-impact-on-shankarpally-land-rates-open-plots.png"
 ---
 
 # How the Regional Ring Road (RRR) is Transforming Shankarpally Real Estate Land Rates
