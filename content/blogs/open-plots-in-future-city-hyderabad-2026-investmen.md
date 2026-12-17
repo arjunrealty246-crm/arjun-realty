@@ -2,7 +2,7 @@
 title: "Open Plots in Future City Hyderabad: 2026 Investment Guide"
 description: "Discover high-return open plots in Future City Hyderabad for 2026. Secure your dream property with Arjun Realty. Call K. Nagarjuna today to book a visit!"
 project: "Arjun Realty"
-image: "/images/blogs/open-plots-future-city-hyderabad-2026.png"
+image: "/images/blogs/open-plots-in-tukkuguda-best-investment-2026.png"
 date: "2026-12-16"
 ---
 
