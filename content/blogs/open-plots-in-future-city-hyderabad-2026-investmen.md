@@ -4,7 +4,7 @@ description: "Discover high-return open plots in Future City Hyderabad for 2026.
 project: "Arjun Realty"
 image: "/images/blogs/open-plots-future-city-hyderabad-2026.png"
 date: "2026-12-16"
---
+---
 
 ## Unlocking Wealth: Why Future City Hyderabad Open Plots Are 2026’s Smartest Investment
 
