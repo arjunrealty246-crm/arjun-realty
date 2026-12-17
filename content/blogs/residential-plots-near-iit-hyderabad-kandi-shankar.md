@@ -3,6 +3,7 @@ title: "Residential Plots Near IIT Hyderabad Kandi & Shankarpally"
 description: "Looking for HMDA plots in Shankarpally West Hyderabad? Invest in ready-to-construct residential plots near IIT Kandi. Book your free site visit today!"
 date: "2026-12-15"
 project: "Open Plots in Shankarpally"
+image: "/images/blogs/residential-plots-near-iit-hyderabad-kandi-shankarpally.png"
 ---
 
 # Why Investing in Residential Plots Near IIT Hyderabad Kandi & Shankarpally is a Smart Move
