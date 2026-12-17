@@ -3,7 +3,7 @@ title: "Plots Near Shamshabad Airport: Invest in JB Harmony Woods 2026"
 description: "Looking for premium plots near Shamshabad Airport? Explore investment potential at Thukkuguda and Srisailam Highway with JB Harmony Woods. Expert guide for 2026."
 date: "2026-12-17"
 project: "Hyderabad Open Plots"
-image: "/images/blogs/default-blog.jpg"
+image: "/images/blogs/Plots-Near-Shamshabad-Airport-Srisailam-Highway.png"
 ---
 
 # Why South Hyderabad is the Ultimate Investment Hub in 2026
