@@ -3,6 +3,7 @@ title: "HMDA & RERA Approved Open Plots in Shankarpally Hyderabad"
 description: "Looking for HMDA & RERA approved open plots in Shankarpally Hyderabad? Invest in high-ROI villa plots with Arjun Realty. Book a free site visit today!"
 date: "2026-12-15"
 project: "Open Plots in Shankarpally"
+image: "/images/blogs/hmda-rera-approved-open-plots-in-shankarpally-hyderabad.png"
 ---
 
 # Why HMDA & RERA Approved Open Plots in Shankarpally are Hyderabad’s Best Investment Bet
