@@ -3,6 +3,7 @@ title: "High ROI Land Investment: Shankarpally vs Mokila Plots"
 description: "Looking for high ROI land investment near Hyderabad's Financial District? Compare Shankarpally and Mokila open plots. Call Arjun Realty today!"
 date: "2026-12-15"
 project: "Open Plots in Shankarpally"
+image: "/images/blogs/high-roi-land-investment-shankarpally-vs-mokila-plots.png"
 ---
 
 # High ROI Land Investment: Shankarpally vs Mokila Open Plots Near Hyderabad’s Financial District
