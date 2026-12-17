@@ -3,6 +3,7 @@ title: "Checklist Before Buying HMDA Plots in Shankarpally"
 description: "Planning NRI real estate investment in Hyderabad? Use this ultimate checklist before buying HMDA approved open plots in Shankarpally. Book a site visit today!"
 date: "2026-12-15"
 project: "Open Plots in Shankarpally"
+image: "/images/blogs/checklist-before-buying-hmda-plots-shankarpally.png"
 ---
 
 # The Ultimate Checklist Before Buying HMDA Approved Open Plots in Shankarpally
