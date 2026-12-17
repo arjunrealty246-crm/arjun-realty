@@ -3,6 +3,7 @@ title: "Best Gated Community Villa Plots in Shankarpally for NRIs"
 description: "Looking for gated community villa plots in Shankarpally? Discover HMDA-approved east-facing corner plots with high ROI. Call Arjun Realty today!"
 date: "2026-12-15"
 project: "Open Plots in Shankarpally"
+image: "/images/blogs/best-gated-community-villa-plots-shankarpally-nris.png"
 ---
 
 # Best Gated Community Villa Plots in Shankarpally for NRI Investors
