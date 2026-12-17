@@ -3,7 +3,7 @@ title: "Top International Schools in Thukkuguda & Raviryal Guide 2026"
 description: "Planning to move to South Hyderabad? Explore top international schools in Thukkuguda and Raviryal. Discover why families are choosing JB Harmony Woods for the best lifestyle."
 date: "2026-12-17"
 project: "Hyderabad Open Plots"
-image: "/images/blogs/international-schools-tukkuguda-hyderabad.jpg"
+image: "/images/blogs/international-schools-tukkuguda-hyderabad.png"
 ---
 
 # Choosing the Best Education: Top International Schools Near Thukkuguda and Raviryal (2026)
