@@ -3,7 +3,7 @@ title: "Open Plots in Tukkuguda: Best Real Estate Investment 2026"
 description: "Discover premium open plots in Tukkuguda with Arjun Realty. Explore high-growth South Hyderabad real estate opportunities near ORR Exit 14 today."
 date: "2026-12-16"
 project: "Hyderabad Open Plots"
-image: "/images/blogs/default-blog.jpg"
+image: "/images/blogs/open-plots-in-tukkuguda-best-real-estate-investment-2026.png"
 ---
 
 # Open Plots in Tukkuguda: The Ultimate Real Estate Investment Destination in 2026
