@@ -131,6 +131,146 @@ const nagarjuna: InsightAuthor = {
 
 export const insights: Insight[] = [
   {
+    slug: "jb-harmony-woods-srisailam-highway-development-connectivity",
+    title:
+      "JB Harmony Woods on Srisailam Highway: Project and Connectivity Guide",
+    seoTitle: "JB Harmony Woods Project & Connectivity",
+    metaDescription:
+      "Explore JB Harmony Woods in Thummaloor: a 53.5-acre FCDA-approved community with 524 villa plots, 50 villas, 30+ amenities and highway context.",
+    excerpt:
+      "A clear guide to JB Harmony Woods at Thummaloor: its FCDA-approved 53.5-acre community, villa plots and boutique villas, clubhouse, infrastructure and setting near South Hyderabad's growth corridors.",
+    category: "Market Updates",
+    categorySlug: "market-updates",
+    publishedAt: "2026-12-19",
+    author: {
+      name: "Arjun Realty",
+      role: "Real Estate Advisory",
+    },
+    featuredProjectSlugs: ["jb-harmony-woods"],
+    showToc: true,
+    sections: [
+      {
+        heading: "JB Harmony Woods: project overview",
+        body: [
+          "JB Harmony Woods is a gated community by JB Infra Group and Arjun Realty in Thummaloor, on the Srisailam Highway in South Hyderabad. The project is described as a 53.5-acre, FCDA-approved development with a mix of villa plots and boutique villas. This guide brings together the supplied project details and the wider corridor context; buyers should confirm current approvals, availability and specifications against the latest documents.",
+          "The community is planned around 524 villa plots and 50 boutique villas. Its stated shared facilities include a clubhouse of more than 36,000 square feet, over 30 amenities and MEP infrastructure. These headline figures help explain the intended scale, but they do not replace checking the sanctioned plan, the specific plot or villa, the agreement and the delivery status of each facility.",
+          "For the project overview, location and current enquiry details, visit [JB Harmony Woods](/projects/jb-harmony-woods).",
+        ],
+        table: {
+          caption:
+            "The principal project details supplied for this overview. Confirm the latest documents and unit-level specifications before making a decision.",
+          columns: ["Project detail", "Stated information"],
+          rows: [
+            ["Project", "JB Harmony Woods"],
+            ["Project by", "JB Infra Group and Arjun Realty"],
+            ["Location", "Thummaloor, Srisailam Highway, South Hyderabad"],
+            ["Approval and scale", "FCDA-approved gated community; 53.5 acres"],
+            ["Residential mix", "524 villa plots and 50 boutique villas"],
+            ["Community facilities", "36,000+ sq.ft. clubhouse and 30+ amenities"],
+            ["Infrastructure", "MEP infrastructure"],
+          ],
+        },
+        caution:
+          "Project facts in this article are an overview, not a title opinion or a substitute for the latest approval, sanctioned layout, agreement or written specifications. Confirm the exact status of the unit and facilities directly before purchase.",
+      },
+      {
+        heading: "Location: Thummaloor on the Srisailam Highway",
+        body: [
+          "The project's location in Thummaloor places it on the Srisailam Highway side of South Hyderabad, near Bharat Future City. For buyers, that positioning makes the highway and the surrounding growth areas relevant when assessing daily access, future travel patterns and the character of the wider locality.",
+          "A corridor name alone does not establish a door-to-door travel time. The route available to a particular plot, road conditions, traffic, access points and the status of connecting infrastructure all matter. Visit the site using the route you expect to take, check it at different times if commuting is important, and confirm the approach and internal roads on the approved plan and on the ground.",
+          "The project location is one part of the decision; the other is the plot or villa itself. Review its position, dimensions, access and the facilities included in the applicable agreement rather than assuming every unit has identical attributes.",
+        ],
+        checklist: [
+          "Confirm the project boundary and the unit's location on the latest sanctioned plan.",
+          "Check the actual approach route and on-site road conditions, not just a map pin.",
+          "Verify the plot or villa dimensions, facing, boundaries and included specifications in writing.",
+          "Ask which facilities are operational, under development or planned, and check the applicable delivery commitments.",
+        ],
+      },
+      {
+        heading: "How the surrounding growth corridor fits in",
+        body: [
+          "The location is commonly considered in relation to several South Hyderabad growth areas: Bharat Future City, the Maheshwaram Electronic Hardware Manufacturing Cluster and Raviryal E-City. Their proximity is useful context when comparing locations, but proximity should not be read as a promise of a particular commute, employment level, infrastructure completion date or property-price outcome.",
+          "When evaluating the Srisailam Highway corridor, separate what exists today from what is being planned, proposed or developed. Check the latest information from the responsible authorities and operators for the status of each destination and its connecting roads. If a facility or road is important to your decision, verify its location, access and current operating status independently.",
+          "For broader background on Bharat Future City and highway connectivity, read our [Hyderabad corridor insights](/insights). Compare that context with an on-site visit and the route you would actually use from the project.",
+        ],
+        locations: [
+          {
+            name: "Bharat Future City",
+            note:
+              "A nearby planned growth area that forms part of the broader South Hyderabad context. Verify current development and access information with official sources.",
+          },
+          {
+            name: "Maheshwaram Electronic Hardware Manufacturing Cluster",
+            note:
+              "An industrial growth destination in the wider corridor context. Confirm its current development status and transport links before relying on it in a commute or investment assessment.",
+          },
+          {
+            name: "Raviryal E-City",
+            note:
+              "A nearby employment and development reference point. Check the particular destination and live route rather than assuming a fixed travel time.",
+          },
+        ],
+        caution:
+          "Nearby planned or developing destinations do not guarantee future appreciation, employment demand or a specific journey time. Treat each as context and verify the current status independently.",
+      },
+      {
+        heading: "Plots, boutique villas and community facilities",
+        body: [
+          "The stated residential mix combines 524 villa plots with 50 boutique villas. That gives buyers two different paths to consider: purchasing a plot and assessing its applicable building conditions, or evaluating a villa against its own layout, specifications and agreement. Ask for the documents that apply to the exact option you are considering.",
+          "The project highlights a clubhouse of more than 36,000 square feet and over 30 amenities, alongside MEP infrastructure. MEP refers to mechanical, electrical and plumbing systems. For practical due diligence, request the facility schedule and specifications, understand what is included in the purchase, and ask which systems and amenities are complete, being delivered or planned.",
+          "A headline amenity count is less useful than knowing how facilities will be maintained and when they will be available. Review the agreement, maintenance arrangements, handover terms and any conditions attached to shared facilities. If a detail is important to your decision, get it confirmed in writing.",
+        ],
+        drivers: [
+          "Compare the plot and villa options separately; their costs, construction choices and ongoing responsibilities can differ.",
+          "Request the sanctioned plan and the specifications for your exact unit.",
+          "Ask for the clubhouse and amenities schedule, including delivery and maintenance arrangements.",
+          "Clarify the scope of MEP infrastructure and how it relates to your plot or villa.",
+        ],
+      },
+      {
+        heading: "A practical checklist before you decide",
+        body: [
+          "FCDA approval is an important starting point, not the end of due diligence. Review the actual approval and sanctioned layout, confirm that the project and the unit you are considering fall within them, and have the relevant records checked by a qualified professional. Make sure the project name, land details and unit identifiers are consistent across the documents.",
+          "Then assess location and delivery separately. Visit the site, inspect access, and compare the on-ground development with the approved plan. Ask for written details on the unit, amenities, infrastructure, payment schedule, handover and maintenance. For a plot, understand what approvals and construction steps will be required later; for a villa, check the exact construction specifications and commitments.",
+          "A measured decision combines the project documents, the site visit and a realistic view of the surrounding corridor. Use the details above as a checklist, not as a substitute for independent verification.",
+        ],
+        checklist: [
+          "Obtain and verify the current FCDA approval and sanctioned layout.",
+          "Match the exact plot or villa to the approved plan and sale documents.",
+          "Inspect access, internal roads and the current condition of the site.",
+          "Get the clubhouse, amenities and MEP specifications and delivery commitments in writing.",
+          "Confirm current availability, charges, agreement terms and maintenance obligations.",
+          "Verify corridor destinations and routes using current official information and an on-site visit.",
+        ],
+        faqs: [
+          {
+            question: "Where is JB Harmony Woods located?",
+            answer:
+              "JB Harmony Woods is in Thummaloor on the Srisailam Highway in South Hyderabad, near Bharat Future City. Check the current route and site access before visiting.",
+          },
+          {
+            question: "What is the stated scale and approval status of the project?",
+            answer:
+              "The project is described as a 53.5-acre, FCDA-approved gated community. Ask to review the current approval and sanctioned layout for the exact project and unit.",
+          },
+          {
+            question: "What residential options and facilities are highlighted?",
+            answer:
+              "The stated mix is 524 villa plots and 50 boutique villas, with a 36,000+ sq.ft. clubhouse, 30+ amenities and MEP infrastructure. Confirm unit-specific details, delivery status and inclusions in writing.",
+          },
+          {
+            question: "Does proximity to Future City or nearby employment areas guarantee appreciation?",
+            answer:
+              "No. Nearby growth areas are location context, not a guarantee of property appreciation, employment or commute times. Check current infrastructure and independent market information before deciding.",
+          },
+        ],
+        caution:
+          "This article is general project and location information, not legal, financial or investment advice. Approvals, specifications, availability and infrastructure status can change; verify the latest position with the relevant authorities, the project team and your own qualified advisers.",
+      },
+    ],
+  },
+  {
     slug: "verify-open-plot-road-access-telangana",
     title:
       "How to Verify Road Access Before Buying an Open Plot in Telangana",
