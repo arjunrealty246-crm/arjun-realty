@@ -110,6 +110,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description,
       images: [shareImage],
     },
+    robots: {
+      index: true,
+      follow: true,
+    },
   };
 }
 
