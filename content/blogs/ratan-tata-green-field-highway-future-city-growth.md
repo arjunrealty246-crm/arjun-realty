@@ -22,8 +22,20 @@ The buzz surrounding the **Bharat Future City** is centered around its massive *
 
 As we look toward the Amangal RRR (Regional Ring Road) connectivity, the land value between the Srisailam Highway and the RRR is expected to witness significant upward momentum. If you are looking for premium plots in this high-growth corridor, our experts at Arjun Realty highly recommend exploring **[JB Harmony Woods](https://arjunrealty.co.in/projects/jb-harmony-woods)**. This project aligns with the southern growth vector, positioning your investment directly in the path of progress.
 
-## Why Mir Khan Pet and South Hyderabad?
-Mir Khan Pet and its surrounding FCDA (Hyderabad Metropolitan Development Authority) plots are becoming the most sought-after assets in Hyderabad. Key reasons for this interest include:
+## Quick Project Snapshot: Phases, Width & Key Landmarks
+
+| Parameter | Key Detail |
+| :--- | :--- |
+| **Total Length** | ~41.5 km |
+| **Road Width (RoW)** | 330 Feet (100 Meters) |
+| **Road Design** | 6-Lane Greenfield Expressway + Proposed Metro Rail Corridor |
+| **Phase 1 (Raviryal Exit 13 → Meerkhanpet)** | ~₹2,000+ Cr estimated project (Rithwik Constructions) |
+| **Phase 2 (Meerkhanpet → Amangal / RRR)** | ~₹2,400 Cr estimated tender (L&T) |
+| **Indicative Highway Land Value** | ~₹5 Cr – ₹10 Cr per acre (varies by frontage & location) |
+
+Along the **Meerkhanpet** stretch, marquee institutional anchors such as the **Amazon Data Center**, **Young India Skills University**, and the **Future City Development Authority (FCDA) Office** are turning this corridor into one of South Hyderabad’s most active investment belts.
+## Why MeerKhanPet and South Hyderabad?
+Mir Khan Pet and its surrounding FCDA (Future City Development Authority) plots are becoming the most sought-after assets in Hyderabad. Key reasons for this interest include:
 * **Infrastructure Upgrades:** The extension of the Metro rail connectivity and the Ratan Tata Green Field Highway.
 * **Proximity to Employment:** Quick access to the Adibatla Aerospace SEZ and the TCS campus.
 * **Strategic Location:** The junction point of the Srisailam Highway and the proposed RRR ensures long-term capital gains.
