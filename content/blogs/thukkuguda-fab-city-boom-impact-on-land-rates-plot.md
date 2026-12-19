@@ -3,7 +3,7 @@ title: "Thukkuguda Fab City Boom: Impact on Land Rates & Plots in 2026"
 description: "Discover how the new Skyward, StreamMax, and LCGC plants in Thukkuguda Fab City are driving land rates. Invest in HMD open plots with Arjun Realty today."
 date: "2026-12-19"
 project: "Hyderabad Open Plots"
-image: "/images/blogs/thukkuguda-fab-city-electronics-hub-real-estate-growth.png"
+image: "/images/blogs/tukkuguda-fab-city-electronics-hub-real-estate-growth.png"
 ---
 
 # Thukkuguda Fab City Boom: Transforming the South Hyderabad Real Estate Landscape
